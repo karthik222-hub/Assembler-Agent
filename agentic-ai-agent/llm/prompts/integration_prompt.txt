@@ -1,0 +1,35 @@
+For this AI agent idea: "{prompt}"
+
+Analyze what integrations would be most beneficial and suggest the best options from these categories:
+
+**APIs & Web Services:**
+- REST APIs, GraphQL endpoints
+- Webhooks for real-time updates
+- Third-party service APIs
+
+**Databases & Storage:**
+- SQL databases (PostgreSQL, MySQL)
+- NoSQL databases (MongoDB, Redis)
+- Vector databases (Pinecone, Weaviate)
+- Cloud storage (S3, GCS)
+
+**SaaS Connectors:**
+- Communication (Slack, Discord, Teams)
+- Email services (SendGrid, Mailgun)
+- CRM systems (Salesforce, HubSpot)
+- Project management (Jira, Trello)
+
+**Cloud Services:**
+- AWS services (Lambda, SQS, SNS)
+- Google Cloud Platform
+- Microsoft Azure
+- Serverless functions
+
+If no integrations are needed for this agent, respond with "No integrations needed."
+
+Otherwise, format your response as:
+Type: [Category from above]
+Name: [Specific service/tool name]
+Purpose: [Why this integration is beneficial]
+
+Suggest 2-4 most relevant integrations, prioritizing those that add the most value.

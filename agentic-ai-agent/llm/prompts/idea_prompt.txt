@@ -1,0 +1,22 @@
+Given this user prompt: "{prompt}"
+
+Generate exactly 4 variations of this idea that are closely related but offer different approaches or perspectives.
+Each variation should be:
+- Practical and implementable
+- Unique in its approach
+- Relevant to the original concept
+- Technically feasible
+
+Consider different:
+- Implementation approaches
+- Use cases or applications
+- Technical architectures
+- User interfaces or interactions
+
+Format your response as:
+1. [First variation with clear description]
+2. [Second variation with clear description]  
+3. [Third variation with clear description]
+4. [Fourth variation with clear description]
+
+Keep each variation concise but descriptive (1-2 sentences).

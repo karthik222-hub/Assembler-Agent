@@ -1,0 +1,57 @@
+system:
+  name: "Agentic AI Agent Builder"
+  version: "1.0.0"
+  environment: "development"
+
+database:
+  host: "localhost"
+  port: 5432
+  name: "agentic_ai"
+  user: "agent_user"
+  password: "agent_pass"
+
+llm:
+  provider: "groq"
+  model: "llama3-8b-8192"
+  max_tokens: 1024
+  temperature: 0.7
+
+agents:
+  idea_generator:
+    enabled: true
+    variations_count: 4
+  
+  integration_suggester:
+    enabled: true
+    categories:
+      - "APIs"
+      - "Databases"
+      - "SaaS"
+      - "Cloud Services"
+  
+  output_designer:
+    enabled: true
+    options_count: 4
+    formats:
+      - "JSON"
+      - "Text"
+      - "CSV"
+      - "Actions"
+
+deployment:
+  safe_mode: true
+  environments:
+    - "development"
+    - "staging"
+    - "production"
+  
+  validation:
+    check_dependencies: true
+    test_integrations: true
+    verify_outputs: true
+
+metrics:
+  track_performance: true
+  track_costs: true
+  track_success_rate: true
+  retention_days: 30

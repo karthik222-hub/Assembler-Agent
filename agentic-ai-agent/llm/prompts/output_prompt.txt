@@ -1,0 +1,37 @@
+For this AI agent: "{prompt}"
+
+Design exactly 4 different output options that would best serve the user's needs.
+
+Consider these output categories:
+
+**Text-based Outputs:**
+- Structured responses (JSON, XML)
+- Natural language responses
+- Reports and summaries
+- Formatted documents
+
+**Data Outputs:**
+- CSV files for analysis
+- Database records
+- API responses
+- Configuration files
+
+**Visual Outputs:**
+- Charts and graphs
+- Dashboards
+- Images or diagrams
+- UI components
+
+**Action-based Outputs:**
+- API calls to external services
+- File operations (create, update, delete)
+- Notifications and alerts
+- Automated workflows
+
+Format your response as:
+1. Format: [Output type] - Description: [What it provides and why it's useful]
+2. Format: [Output type] - Description: [What it provides and why it's useful]
+3. Format: [Output type] - Description: [What it provides and why it's useful]
+4. Format: [Output type] - Description: [What it provides and why it's useful]
+
+Each option should be distinct and serve different use cases or preferences.

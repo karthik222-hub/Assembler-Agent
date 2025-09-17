@@ -1,0 +1,28 @@
+{
+  "generate_request": {
+    "prompt": "I want a chatbot that helps with mathematics"
+  },
+  
+  "assemble_request_with_dict_output": {
+    "agent_name": "MathChatbot",
+    "selected_idea": "Conversational AI assistant for mathematics with natural language understanding",
+    "selected_integrations": [
+      {
+        "type": "Database",
+        "name": "PostgreSQL", 
+        "purpose": "Store conversation history and math problems"
+      }
+    ],
+    "selected_output": {
+      "format": "JSON",
+      "description": "Structured response with answer, explanation, and confidence score"
+    }
+  },
+  
+  "assemble_request_with_string_output": {
+    "agent_name": "MathChatbot",
+    "selected_idea": "Conversational AI assistant for mathematics with natural language understanding",
+    "selected_integrations": [],
+    "selected_output": "Natural language responses for direct user interaction"
+  }
+}
